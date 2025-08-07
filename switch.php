@@ -55,8 +55,6 @@
 </html>
 
 
-hdjfhksjhfkjshfj
-
 <?php
  echo "git commit"
 ?>
